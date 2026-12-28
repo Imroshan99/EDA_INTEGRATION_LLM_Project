@@ -1,4 +1,3 @@
-https://www.youtube.com/watch?v=NM8XwKw-d7k
 
 # EDA INTEGRAION USING LLM FRAMEWORK USING
 - OLLAMA || - MISTRAL AI || - GRADIO UI
@@ -18,6 +17,4 @@ https://www.youtube.com/watch?v=NM8XwKw-d7k
 - Embarked - Port of embarkation (C = Cherbourg, Q = Queenstown, S = Southampton)
 
 
-
-![image Alt](https://github.com/kodigitaccount/EDA_INTEGRATION_LLM/blob/124717db0acf3b14302ae07d7e461829a2683bc9/WhatsApp%20Image%202025-02-27%20at%207.08.13%20PM.jpeg)
 
